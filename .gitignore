@@ -1,0 +1,30 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Buildozer / python-for-android output
+.buildozer/
+bin/
+build/
+dist/
+build_env_3.12/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large local inference assets
+kokoro-v1.0-f16.onnx
+kokoro-v1.0-f16.onnx.mp3
+kokoro-v1.0.int8.onnx
+voices_f16.json
+
+voicesf16.json
+
+pydantic
+websockets
+wsproto
