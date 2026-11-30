@@ -73,6 +73,4 @@ The `pydantic`, `websockets`, and `wsproto` directories are copied third-party s
 - wsproto `1.3.2`: MIT License.
 - Android ONNX Runtime `1.22.0`: supplied through the Maven dependency in `buildozer.spec`; review and include its license notices in any distributed APK/source bundle.
 
-The Kokoro ONNX model, voice embeddings, tokenizer, and any phoneme assets may have separate terms from the application code. Confirm their upstream licenses and redistribution permissions before committing or distributing them. A permissive software-library license does not automatically grant permission to redistribute model weights or voice data.
-
-For a clean source repository, keep large model/voice assets outside Git or use an approved Git LFS/artifact-storage workflow, and add the corresponding upstream notices before publishing a build.
+The Kokoro ONNX model, voice embeddings, tokenizer, and any phoneme assets may have separate terms from the application code.
