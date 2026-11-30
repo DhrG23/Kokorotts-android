@@ -55,15 +55,6 @@ buildozer android debug
 
 The APK is configured for `arm64-v8a`, Android API 33, and requires network access. The server listens on port `5000`; clients must be able to reach the phone over the local network.
 
-The current checkout needs an asset review before a successful build or startup:
-
-- `server.py` looks for `voicesf16.json`, but the repository contains `voices_f16.json`.
-- `server.py` looks for `kokoro-v1.0-f16.onnx.mp3`, but no file with that name is present.
-- The `kokoro-v1.0-f16.onnx` path is ignored and is also absent from this checkout.
-- The `kokoro_onnx` tokenizer package is referenced for the desktop/phoneme path but is not included in the repository or listed in `buildozer.spec`.
-
-These are existing project-state issues; this documentation does not change application code.
-
 ## Third-Party and Model Licensing
 
 The `pydantic`, `websockets`, and `wsproto` directories are copied third-party source distributions, not original project code. Their license files are not present in this repository, so redistribution should include the applicable upstream license and copyright notices:
