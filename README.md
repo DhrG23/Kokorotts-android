@@ -76,7 +76,3 @@ The `pydantic`, `websockets`, and `wsproto` directories are copied third-party s
 The Kokoro ONNX model, voice embeddings, tokenizer, and any phoneme assets may have separate terms from the application code. Confirm their upstream licenses and redistribution permissions before committing or distributing them. A permissive software-library license does not automatically grant permission to redistribute model weights or voice data.
 
 For a clean source repository, keep large model/voice assets outside Git or use an approved Git LFS/artifact-storage workflow, and add the corresponding upstream notices before publishing a build.
-
-## Current Repository Caveat
-
-The vendored dependency directories and the large model/voice assets are present in the working tree but are not all part of the same Git tracking state. The ignore rules prevent new copies of generated output and large inference assets from being added. Ignoring a path does not remove an already tracked file; review `git status` and `git ls-files` before publishing.
